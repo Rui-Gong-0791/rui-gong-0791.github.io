@@ -16,10 +16,10 @@
       <description>来自：豫章故郡，洪都新府。</description>
     </item>
     <item>
-      <title>Courses</title>
-      <link>https://rui-gong-0791.github.io/courses/</link>
+      <title>Notes</title>
+      <link>https://rui-gong-0791.github.io/notes/</link>
       <pubDate>Wed, 07 Feb 2024 00:00:00 +0000</pubDate>
-      <guid>https://rui-gong-0791.github.io/courses/</guid>
+      <guid>https://rui-gong-0791.github.io/notes/</guid>
       <description>Notes of some courses I took at Uwaterloo and GaTech.</description>
     </item>
     <item>
@@ -42,7 +42,7 @@ I have just switched from Jekyll and a theme called Xixia to Hugo recently. Hugo
       <link>https://rui-gong-0791.github.io/teaching/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://rui-gong-0791.github.io/teaching/</guid>
-      <description> University of Waterloo CO372 Portfolio Optimization: Holding oﬀice hours, marking assignments and exams. 2021.09-2022.04, 2022.09-2022.12 CO471/671 Semidefinite Programming: Marking assignments. 2022.05-2022.08 Georgia Institute of Technology </description>
+      <description> University of Waterloo CO372 Portfolio Optimization: Holding oﬀice hours, marking assignments and exams. 2021.09-2022.04, 2022.09-2022.12 CO471/671 Semidefinite Programming: Marking assignments. 2022.05-2022.08 Georgia Institute of Technology Statistics and its Applications: course instructor, designing course materials, giving lectures. 2026.01-2026.04 </description>
     </item>
   </channel>
 </rss>
